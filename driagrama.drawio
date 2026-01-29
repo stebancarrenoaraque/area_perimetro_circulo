@@ -1,0 +1,51 @@
+<mxfile host="65bd71144e">
+    <diagram id="AJJc8727gPzPydX-MBSP" name="Page-1">
+        <mxGraphModel dx="418" dy="483" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="2" value="Inicio" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+                    <mxGeometry x="210" y="90" width="90" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="3" value="r" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+                    <mxGeometry x="207.5" y="160" width="95" height="30" as="geometry"/>
+                </mxCell>
+                <UserObject label="a=&lt;span style=&quot;color: rgb(31, 31, 31); font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif; font-size: 14px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;π&lt;/span&gt;&lt;span style=&quot;color: rgb(71, 71, 71); font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;R²&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(71, 71, 71); font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;p=2&lt;/span&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255); color: rgb(31, 31, 31); font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif; font-size: 14px; text-align: start;&quot;&gt;πr&lt;/span&gt;&lt;/div&gt;" link="&lt;strong class=&quot;Yjhzub&quot;&gt;&lt;span class=&quot;mTEjhd&quot;&gt;&lt;span class=&quot;dteT0b&quot;&gt;&lt;div style=&quot;position: relative; direction: ltr;display: inline-block;&quot; data-xpm-copy-root=&quot;&quot;&gt;&lt;img data-atf=&quot;1&quot; data-csiid=&quot;HgJ6acm1MrqLwbkPvf-62Q8_6&quot; style=&quot;pointer-events: none; position: absolute; height: 100%; width: 100%; left: 0; top: 0;&quot; src=&quot;data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==&quot; role=&quot;presentation&quot; draggable=&quot;false&quot; data-xpm-latex=&quot;\pi&quot; aria-hidden=&quot;true&quot;&gt;&lt;div style=&quot;display: block; inset: 0; opacity: 0.001; overflow: hidden; position: absolute; user-select: none;&quot;&gt;&lt;math xmlns=&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mi&gt;π&lt;/mi&gt;pi&lt;/math&gt;&lt;/div&gt;&lt;svg style=&quot;vertical-align: -0.013em; overflow: visible; user-select: none;&quot; viewBox=&quot;0 -0.428 0.558 0.441&quot; height=&quot;0.441em&quot; width=&quot;0.558em&quot; direction=&quot;ltr&quot; aria-hidden=&quot;true&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;&gt;&lt;text transform=&quot;translate(0,0)&quot; style=&quot;font-family: XITSMath-Regular; font-size: 1px&quot; fill=&quot;#0A0A0A&quot;&gt;𝜋&lt;/text&gt;&lt;/svg&gt;&lt;/div&gt;&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt; " id="4">
+                    <mxCell style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#b85450;" vertex="1" parent="1">
+                        <mxGeometry x="195" y="220" width="120" height="60" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="5" value="a,p" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+                    <mxGeometry x="202.5" y="310" width="105" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="6" value="FIN" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+                    <mxGeometry x="207.5" y="370" width="95" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="7" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="2" target="3">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="190" y="290" as="sourcePoint"/>
+                        <mxPoint x="240" y="240" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="10" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="3" target="4">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="190" y="280" as="sourcePoint"/>
+                        <mxPoint x="240" y="230" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="11" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="4" target="5">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="190" y="280" as="sourcePoint"/>
+                        <mxPoint x="240" y="230" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="12" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=0.775;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="5" target="6">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="190" y="280" as="sourcePoint"/>
+                        <mxPoint x="240" y="230" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
